@@ -1,0 +1,69 @@
+body {
+    margin: 12;
+    font-family:sans-serif;
+    background: #aeceef;
+}
+header {
+    background: rgb(146, 203, 223);
+    color: rgb(0, 0, 0);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: 600;
+}
+.hero {
+    background: url("https://images.troll.is/v1/troll/aOU_CZ5xUNkB1ssI_heronultidaywinter.webp?auto=format%2Ccompress&rect=0%2C0%2C8322%2C3202&h=731&width=2048") center;
+
+    padding: 250px 40px;
+    text-align: center;
+    color: white;
+}
+.packages {
+    padding: 50px;
+    text-align: center;
+}
+
+.packages h3 {
+    color:black;
+    font-size: 25px;
+}
+.card {
+    flex: content;
+    display: inline-block;
+    width: 290px;
+    margin: 15px;
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px black;
+}
+.formbox {
+    width: 350px;
+    background: rgb(235, 239, 239);
+    padding: 100px;
+    margin: 100px auto;
+    border-radius: 50px;
+    box-shadow: 0 5px 10px rgb(31, 30, 30);
+    text-align: center;
+}
+.formbox input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+.formbox button {
+    background: #0b6073;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 21px;
+}
+#footer
+{
+    background: #111;
+}
